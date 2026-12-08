@@ -394,3 +394,11 @@
 
 
 > **Note (2026-11-28):** Weekend experiment — tested optimal posting time prediction on 4 dev accounts. Engagement peak at 7–9 AM and 7–9 PM local time consistent with published studies. Will ship heatmap-based suggestion in next sprint.
+
+
+### Week 49 Progress (2026-12-08)
+
+- ✅ Comment classifier confidence threshold (per-workspace config)
+- ✅ DM inter-message gap enforcement (Meta policy compliance)
+- 🔄 Analytics: follower growth chart + engagement rate card
+- 📋 Next: Multi-account comparative analytics view
