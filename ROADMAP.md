@@ -402,3 +402,11 @@
 - ✅ DM inter-message gap enforcement (Meta policy compliance)
 - 🔄 Analytics: follower growth chart + engagement rate card
 - 📋 Next: Multi-account comparative analytics view
+
+
+### Week 51 Progress (2026-12-22)
+
+- ✅ Comment classifier confidence threshold (per-workspace config)
+- ✅ DM inter-message gap enforcement (Meta policy compliance)
+- 🔄 Analytics: follower growth chart + engagement rate card
+- 📋 Next: Multi-account comparative analytics view
